@@ -3,6 +3,37 @@
 기존 사이트(www.a3sc.co.kr)의 디자인 시스템 `b.css` 위에 얹는 신규 화면입니다.
 기준 화면: `/a3sc/ISMA3SC003M4.do` (AI 플랫폼).
 
+## 저장소
+
+| 구분 | 주소 |
+|---|---|
+| 회사 저장소 (기준) | https://github.com/A3-SECURITY/webpage_one_cycle_framwork |
+| 작업 저장소 (원본) | https://github.com/wdlab1958/a3sc |
+| 검토용 공개 주소 | https://wdlab1958.github.io/a3sc/ (작업 저장소의 GitHub Pages) |
+
+2026-12-02 에 작업 저장소의 `main` 이력을 그대로 회사 저장소로 옮겼습니다. 이후 변경은 회사 저장소에 올립니다.
+
+    git clone git@github.com:A3-SECURITY/webpage_one_cycle_framwork.git
+
+소개 영상(`resources/video/onecycle_intro.mp4`, 약 87MB)이 저장소에 그대로 들어 있습니다.
+GitHub 의 파일 한 개 한도(100MB)보다 작지만 50MB 를 넘어 푸시할 때 경고가 나옵니다. 영상이 100MB 를 넘게 되면 Git LFS 로 옮겨야 합니다.
+
+## 폴더 구성
+
+| 경로 | 내용 | 운영 서버 반영 |
+|---|---|---|
+| `fragment/ISMA3SC003M5_main.html` | 본문 원본. 내용은 이 파일만 고칩니다 | 올림 |
+| `resources/css/A3/renewal/onecycle.css` | 페이지 전용 스타일 (`.oc-`) | 올림 |
+| `resources/images/A3/renewal/img/onecycle_poster.jpg` | 영상 대표 이미지 | 올림 |
+| `resources/video/onecycle_intro.mp4` | 소개 영상 | 올림 |
+| `build_preview.py` | 본문과 기존 화면의 머리글·바닥글을 합쳐 미리보기 두 개를 만드는 스크립트 | 올리지 않음 |
+| `ISMA3SC003M5.html` | 로컬 미리보기 (스크립트가 만듦, 직접 고치지 않음) | 올리지 않음 |
+| `index.html` | GitHub Pages 용 미리보기 (스크립트가 만듦, 직접 고치지 않음) | 올리지 않음 |
+| `reference/ISMA3SC003M4.html` | 기준 화면(003M4) 사본. 머리글·바닥글을 여기서 가져옴 | 올리지 않음 |
+| `resources/` 의 나머지 | `b.css`, 글꼴, 로고 등 기존 사이트 사본 | 올리지 않음 |
+| `video_build/onecycle_intro.srt` | 소개 영상 자막 사본 | 올리지 않음 |
+| `.nojekyll` | GitHub Pages 가 파일을 가공 없이 내보내게 하는 표시 | 올리지 않음 |
+
 ## 운영 서버에 올릴 파일 (신규 4개)
 
 | 파일 | 올릴 위치 | 내용 |
@@ -48,6 +79,10 @@
     python3 -m http.server 8765         # http://127.0.0.1:8765/ISMA3SC003M5.html
 
 경로가 `/resources/...` 로 시작하므로 파일을 직접 열지 말고 위처럼 서버로 봅니다.
+
+`build_preview.py` 는 `ISMA3SC003M5.html` 과 `index.html` 을 함께 만듭니다. 본문을 고쳤으면 실행한 뒤 세 파일을 같이 커밋합니다.
+`index.html` 은 자원을 상대 경로로 부르고 검색 노출을 막아(`noindex,nofollow`) 둔 검토용입니다.
+회사 저장소에서 GitHub Pages 를 켜면(`main` 브랜치, 최상위 폴더) 같은 `index.html` 이 그대로 열립니다.
 
 ## 소개 영상 다시 만들기
 
