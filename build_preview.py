@@ -20,7 +20,7 @@ ROUTES = {
     "/a3sc/ISMA3SC003M6.do": "https://wdlab1958.github.io/WDLAB-LLMOps-Webpage/",
     "/a3sc/ISMA3SC003M7.do": "https://wdlab1958.github.io/SSC-Platform-Webpage/",
     "/a3sc/ISMA3SC003M8.do": "https://wdlab1958.github.io/webpage_proof_skills/",
-    "/a3sc/ISMA3SC003M9.do": "https://wdlab1958.github.io/ARGUS-Webpage/",
+    "/a3sc/ISMA3SC003M9.do": "https://wdlab1958.github.io/PELTA.dome-Webpage/",
     "/a3sc/ISMA3SC003M10.do": "https://wdlab1958.github.io/webpage_myelin/",
 }
 
